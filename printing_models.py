@@ -1,13 +1,4 @@
-def print_models(unprinted, completed):
-    while unprinted:
-        val = unprinted.pop()
-        print('printing: ' + val)
-        completed.append(val)
-    return completed
-
-def show_completed_models(list):
-    for val in list:
-        print(val)
+from printing_funktions import print_models, show_completed_models 
 
 unprinted_designs = ['phone case', 'robot pendant', 'dodecahedron']  
 completed_models = [] 

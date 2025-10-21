@@ -1,4 +1,3 @@
-def greet_user(name):
-    print('hello ' + name)
+from greeter_function import *
 
 greet_user('bob')

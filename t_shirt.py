@@ -1,4 +1,4 @@
-def make_shirt(size= 'l', text= 'i love python'):
+def make_shirt(size='l', text='i love python'):
     print("the size of the shirt is " + size)
     print("the text on the shirt is: " + text)
 
